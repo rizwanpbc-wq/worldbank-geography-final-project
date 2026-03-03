@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Global Examples</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="progress"><i></i></div>
+  <div class="container">
+    <div class="nav" data-nav>
+      <a class="brand" href="index.html" aria-label="Go to Home">
+        <div class="logo" aria-hidden="true"></div>
+        <span>World Bank • Geography Final</span>
+      </a>
+
+      <div class="navlinks" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="climate-disasters.html">Climate & Disasters</a>
+        <a href="global-examples.html">Global Examples</a>
+        <a href="impact-debate.html">Impact & Debate</a>
+        <a href="geography.html">Geography</a>
+        <a href="sources.html">Sources</a>
+      </div>
+
+      <div class="mobile">
+        <button class="btn small" id="menuBtn" aria-expanded="false" aria-controls="drawer">Menu</button>
+      </div>
+    </div>
+
+    <div class="drawer" id="drawer" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="climate-disasters.html">Climate & Disasters</a>
+      <a href="global-examples.html">Global Examples</a>
+      <a href="impact-debate.html">Impact & Debate</a>
+      <a href="geography.html">Geography</a>
+      <a href="sources.html">Sources</a>
+    </div>
+  </div>
+</div>
+
+<main class="fadeIn">
+  <div class="container">
+    <div class="section">
+      <div class="kicker">
+        <span class="pill"><b>Geography Final</b> • Premium Website Format</span>
+        <span class="pill">Topic: <b>World Bank + Development</b></span>
+      </div>
+      <h1>Global Examples</h1>
+      <p>Interactive case examples from different regions. Click a marker to explore each mini case study.</p>
+    </div>
+  </div>
+
+  
+<section class="section">
+  <div class="container">
+    <div class="grid two">
+      <div class="card elevate">
+        <h2>Global Examples (interactive)</h2>
+        <p>
+          Click a marker to open a mini case study. Use filters to compare regions. This section is designed to help answer the essential question with evidence and balance.
+        </p>
+        <div class="filters">
+          <button class="btn primary" data-filter="All">Show All</button>
+          <button class="btn" data-filter="Caribbean">Caribbean</button>
+          <button class="btn" data-filter="South Asia">South Asia</button>
+          <button class="btn" data-filter="Southeast Asia">Southeast Asia</button>
+        </div>
+        <div class="divider"></div>
+        <p><small>Tip: On desktop, hover markers to see labels. On mobile, tap markers.</small></p>
+      </div>
+
+      <div class="card elevate">
+        <h2>What you should notice</h2>
+        <p>
+          The World Bank can help recovery and development, but outcomes vary by region.
+          Differences often come from governance strength, corruption risk, logistics, and geographic exposure to repeated disasters.
+        </p>
+        <span class="badge warn">Key idea: mixed results</span>
+      </div>
+    </div>
+
+    <div class="mapWrap" style="margin-top:14px">
+      
+<svg class="worldSvg" viewBox="0 0 1000 420" role="img" aria-label="Stylized world map">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="rgba(124,92,255,.45)"/>
+      <stop offset="1" stop-color="rgba(0,209,255,.35)"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="420" rx="22" fill="rgba(0,0,0,.10)"/>
+  <!-- Americas -->
+  <path d="M210,95 C145,120 140,190 165,240 C190,290 225,290 250,260
+           C285,220 300,180 285,135 C270,95 245,80 210,95 Z"
+        fill="url(#g)" opacity=".95"/>
+  <path d="M270,260 C240,292 240,340 268,365 C305,398 335,385 350,350
+           C360,325 342,290 315,270 C295,255 285,252 270,260 Z"
+        fill="url(#g)" opacity=".90"/>
+  <!-- Europe/Africa -->
+  <path d="M520,120 C470,130 455,175 478,205 C505,240 540,232 560,210
+           C580,190 590,160 575,140 C560,120 545,115 520,120 Z"
+        fill="url(#g)" opacity=".93"/>
+  <path d="M560,210 C525,240 515,305 550,340 C590,380 645,360 660,315
+           C675,270 640,230 600,215 C585,210 570,208 560,210 Z"
+        fill="url(#g)" opacity=".88"/>
+  <!-- Asia/Oceania -->
+  <path d="M700,130 C650,150 650,210 690,238 C745,275 820,260 855,220
+           C885,185 860,140 815,125 C780,112 740,118 700,130 Z"
+        fill="url(#g)" opacity=".92"/>
+  <path d="M825,290 C800,302 800,330 820,345 C845,365 875,355 885,335
+           C898,310 870,280 825,290 Z"
+        fill="url(#g)" opacity=".85"/>
+</svg>
+
+
+      <!-- Haiti marker -->
+      <button class="marker" data-open="haiti" style="left:24%; top:42%" aria-label="Open Haiti case study"></button>
+      <div class="tooltip" style="left:24%; top:42%">Haiti</div>
+
+      <!-- Pakistan marker -->
+      <button class="marker" data-open="pakistan" style="left:58%; top:46%" aria-label="Open Pakistan case study"></button>
+      <div class="tooltip" style="left:58%; top:46%">Pakistan</div>
+
+      <!-- Philippines marker -->
+      <button class="marker" data-open="philippines" style="left:78%; top:50%" aria-label="Open Philippines case study"></button>
+      <div class="tooltip" style="left:78%; top:50%">Philippines</div>
+    </div>
+
+    <div class="grid three" style="margin-top:14px">
+      <div class="card elevate" data-region="Caribbean">
+        <div class="kicker">
+          <span class="badge warn">Mixed</span>
+          <span class="pill">Caribbean</span>
+        </div>
+        <h3>Haiti — Earthquake recovery</h3>
+        <p>Rebuilding after a major earthquake. Progress happened, but long-term instability can slow outcomes.</p>
+        <button class="btn small" data-open="haiti">Open case →</button>
+      </div>
+      <div class="card elevate" data-region="South Asia">
+        <div class="kicker">
+          <span class="badge warn">Mixed</span>
+          <span class="pill">South Asia</span>
+        </div>
+        <h3>Pakistan — Flood recovery</h3>
+        <p>Flood resilience and rebuilding. Outcomes vary by region depending on local capacity and implementation.</p>
+        <button class="btn small" data-open="pakistan">Open case →</button>
+      </div>
+      <div class="card elevate" data-region="Southeast Asia">
+        <div class="kicker">
+          <span class="badge good">Stronger</span>
+          <span class="pill">Southeast Asia</span>
+        </div>
+        <h3>Philippines — Typhoon resilience</h3>
+        <p>Disaster risk reduction systems. More consistent results where monitoring and institutions are stronger.</p>
+        <button class="btn small" data-open="philippines">Open case →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="panel">
+    <div class="card elevate">
+      <div class="modalHeader">
+        <div>
+          <h2 id="mTitle">Case Study</h2>
+          <div style="margin-top:8px; display:flex; gap:10px; flex-wrap:wrap; align-items:center">
+            <span class="badge warn" id="mBadge">Effectiveness: Mixed</span>
+            <span class="pill" id="mWhere">Location note</span>
+          </div>
+        </div>
+        <button class="modalClose" id="modalClose" aria-label="Close">✕</button>
+      </div>
+
+      <div class="grid two">
+        <div class="card soft">
+          <h3>What happened</h3>
+          <ul class="list" id="mHappened"></ul>
+        </div>
+        <div class="card soft">
+          <h3>What the World Bank did</h3>
+          <ul class="list" id="mDid"></ul>
+        </div>
+      </div>
+
+      <div class="grid two" style="margin-top:12px">
+        <div class="card soft">
+          <h3>Results / improvements</h3>
+          <ul class="list" id="mResults"></ul>
+        </div>
+        <div class="card soft">
+          <h3>Challenges / limits</h3>
+          <ul class="list" id="mChallenges"></ul>
+        </div>
+      </div>
+
+      
+      <div class="grid two" style="margin-top:12px">
+        <div class="card soft">
+          <h3>Key data highlights</h3>
+          <p style="margin:0; color: rgba(255,255,255,.75)">Numbers and project details below come from World Bank press releases, results pages, and project documents.</p>
+        </div>
+        <div class="card soft">
+          <h3>Key sources</h3>
+          <ul class="list" id="mSources"></ul>
+        </div>
+      </div>
+
+<div class="result" style="margin-top:12px">
+        <b>How this connects to the essential question:</b>
+        <p style="margin:6px 0 0 0; color: rgba(255,255,255,.75)">
+          These cases show that effectiveness can be real—but varies by region based on geography (risk exposure) and governance (implementation quality).
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/examples.js"></script>
+
+</main>
+
+
+<div class="footer">
+  <div class="container">
+    <div class="row">
+      <small>Made by Muhammad • Geography Final Project • March 2026</small>
+      <small>
+        <a href="sources.html">Works Cited</a> ·
+        <a href="index.html#essential-question">Essential Question</a>
+      </small>
+    </div>
+  </div>
+</div>
+
+<button class="btn backTop" id="backTop" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+
+
+</body>
+</html>
